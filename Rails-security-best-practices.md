@@ -1,4 +1,7 @@
-Useful resources : [Rails best practices](https://github.com/ankane/secure_rails)
+Useful resources : 
+* [resource mainly used for this list](https://github.com/ankane/secure_rails) 
+* [other checklist](https://github.com/brunofacca/zen-rails-security-checklist)
+
 
 1. Use authentication gem (e.g., Device)
 2. Use authorisation gem (e.g., Pundit)
@@ -12,9 +15,19 @@ Useful resources : [Rails best practices](https://github.com/ankane/secure_rails
 
 5. Prevent [host header injection](http://carlos.bueno.org/2008/06/host-header-injection.html) - add the following to config/environments/production.rb
 
-`config.action_controller.default_url_options = {host: "www.yoursite.com"}
-config.action_controller.asset_host = "www.yoursite.com"`
+`config.action_controller.default_url_options = {host: "www.weareclan.co"}
+config.action_controller.asset_host = "www.weareclan.co"`
 
-6. Make sure sensitive request parameters aren’t logged - add the following to config/initializers/filter_parameter_logging.rb
+6. Make sure sensitive request parameters aren’t logged - for example add the following to config/initializers/filter_parameter_logging.rb
 
 `Rails.application.config.filter_parameters += [:credit_card_number]`
+
+7. Enforce request throttling on key routes such as /login, using the gem [Rack Attack](https://github.com/kickstarter/rack-attack) middleware
+
+8. Notify users of password changes
+
+9. Notify users of email address changes - send an email to both the old and new address
+
+10. Don't store credentials in the GitHub repository, use the gem [Figaro](https://github.com/laserlemon/figaro)
+
+11. Use [Brakeman](https://github.com/presidentbeef/brakeman) to run static security analysis of the code
