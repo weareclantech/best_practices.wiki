@@ -1,6 +1,6 @@
 Useful resources : 
 * [resource mainly used for this list](https://github.com/ankane/secure_rails) 
-* [other checklist](https://github.com/brunofacca/zen-rails-security-checklist)
+* [other great checklist](https://github.com/brunofacca/zen-rails-security-checklist)
 
 
 1. Use authentication gem (e.g., Device for rails Apps, Signature or Tiddle for Rails APIs)
