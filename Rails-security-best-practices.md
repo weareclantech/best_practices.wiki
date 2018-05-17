@@ -5,12 +5,11 @@ Useful resources :
 
 1. Use authentication gem (e.g., Device for rails Apps, Signature or Tiddle for Rails APIs)
 2. Use authorisation gem (e.g., Pundit)
-3. Redirect to HTTPS :
+3. Use [SecureHeaders](https://github.com/twitter/secure_headers) : [explanation of how it works on rails](https://www.slideshare.net/matiaskorhonen/rails-and-content-security-policies-66794456?trk=v-feed)
+
+4. Redirect to HTTPS and Add domain to the [HSTS preload list](https://hstspreload.org) (see explanation : [hsts in rails](https://blog.bigbinary.com/2016/08/24/rails-5-adds-more-control-to-fine-tuning-ssl-usage.html) ): 
 
 `config.force_ssl = true`
-
-4. Add domain to the [HSTS preload list](https://hstspreload.org) (see explanation : [hsts in rails](https://blog.bigbinary.com/2016/08/24/rails-5-adds-more-control-to-fine-tuning-ssl-usage.html) ):
- 
 `config.ssl_options = {hsts: {subdomains: true, preload: true, expires: 1.year}}`
 
 5. Prevent [host header injection](http://carlos.bueno.org/2008/06/host-header-injection.html) - add the following to config/environments/production.rb
