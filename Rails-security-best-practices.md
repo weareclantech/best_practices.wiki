@@ -12,5 +12,4 @@ Useful resources : [Rails best practices](https://github.com/ankane/secure_rails
 5. Prevent [host header injection](http://carlos.bueno.org/2008/06/host-header-injection.html) - add the following to config/environments/production.rb
 
 `config.action_controller.default_url_options = {host: "www.yoursite.com"}
-
 config.action_controller.asset_host = "www.yoursite.com"`
