@@ -3,7 +3,7 @@ Useful resources :
 * [other checklist](https://github.com/brunofacca/zen-rails-security-checklist)
 
 
-1. Use authentication gem (e.g., Device)
+1. Use authentication gem (e.g., Device for rails Apps, Signature or Tiddle for Rails APIs)
 2. Use authorisation gem (e.g., Pundit)
 3. Redirect to HTTPS :
 
